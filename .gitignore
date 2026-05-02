@@ -1,0 +1,5 @@
+*.o
+luac
+lua
+liblua.a
+lua_mod.zip

@@ -1,0 +1,16 @@
+./lua_mod/lua/lua: module 'thomesafe' not found:
+	no field package.preload['thomesafe']
+	no file '/usr/local/share/lua/5.3/thomesafe.lua'
+	no file '/usr/local/share/lua/5.3/thomesafe/init.lua'
+	no file '/usr/local/lib/lua/5.3/thomesafe.lua'
+	no file '/usr/local/lib/lua/5.3/thomesafe/init.lua'
+	no file './thomesafe.lua'
+	no file './thomesafe/init.lua'
+	no file './thomesafe.so'
+	no file '/usr/local/lib/lua/5.3/thomesafe.so'
+	no file '/usr/local/lib/lua/5.3/loadall.so'
+	no file './thomesafe.so'
+stack traceback:
+	[C]: in function 'require'
+	?: in main chunk
+	[C]: in ?
